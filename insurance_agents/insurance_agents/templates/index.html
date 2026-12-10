@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intelligent Insurance Service Agents</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="chat">
+  <header><h1>🛡️ Insurance Service Agents</h1>
+    <p>Try: <i>POL1001</i> · <i>status of CLM2002</i> · <i>file a claim</i> · <i>health quote</i></p></header>
+  <div id="log"></div>
+  <div class="chips">
+    <button>Check my policy</button><button>File a claim</button>
+    <button>Get a quote</button><button>Claim status CLM2001</button>
+  </div>
+  <form id="form"><input id="msg" placeholder="Type your message..." autocomplete="off" autofocus>
+  <button>Send</button></form>
+</div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
